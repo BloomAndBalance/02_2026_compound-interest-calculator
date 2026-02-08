@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Compound Interest Calculator</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="card">
+    <h1>Compound Interest Calculator</h1>
+
+    <label>
+      Starting Balance ($)
+      <input type="number" id="principal" placeholder="e.g., 10000" />
+    </label>
+
+    <label>
+      Annual Return (%)
+      <input type="number" id="rate" placeholder="e.g., 7" />
+    </label>
+
+    <label>
+      Years
+      <input type="number" id="years" placeholder="e.g., 10" />
+    </label>
+
+    <label>
+      Monthly Contribution ($)
+      <input type="number" id="monthly" placeholder="e.g., 200" />
+    </label>
+
+    <button id="calcBtn">Calculate</button>
+
+    <p class="result" id="result">Enter values and click Calculate.</p>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
